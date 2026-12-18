@@ -37,3 +37,21 @@ packaging/innosetup/Output/
 node_modules/
 .wrangler/
 
+# Local tooling, build artifacts and archives (never commit)
+.claude/
+.idea/
+*.bundle
+*.zip
+*.tar.gz
+dist_out/
+publish-5.*/
+_work/
+scratch_shots/
+_nm/
+bisnor_532/
+tizen-build/
+tools_i18n/
+pr12*.json
+rel_list.json
+Bisnor-*
+

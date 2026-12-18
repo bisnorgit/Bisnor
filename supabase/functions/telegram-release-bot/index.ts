@@ -1,6 +1,6 @@
 const OWNER_ID = 5997592961;
 const CHANNEL = "@Bisnor";
-const REPOSITORY = "nikan48g/Bisnor";
+const REPOSITORY = "bisnorgit/Bisnor";
 const WATERMARK =
   'بیسنور، تماشا بدون مرز <a href="https://web.telegram.org/k/assets/img/emoji/1f48e.png">💎</a> | <a href="https://t.me/Bisnor">@Bisnor</a>';
 

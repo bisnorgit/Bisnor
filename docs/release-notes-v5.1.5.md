@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/nikan48g/Bisnor/main/logo.png" width="120" alt="Bisnor Logo">
+<img src="https://raw.githubusercontent.com/bisnorgit/Bisnor/main/logo.png" width="120" alt="Bisnor Logo">
 
 # Bisnor v5.1.5 💎
 

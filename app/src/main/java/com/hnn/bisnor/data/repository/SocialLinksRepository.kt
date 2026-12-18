@@ -29,7 +29,7 @@ object SocialLinksRepository {
     /** Shown when social.md can't be reached, so the section never disappears offline. */
     private val DEFAULTS = listOf(
         SocialLink("telegram", Tr.s(R.string.s_48526f8), "https://t.me/bisnor"),
-        SocialLink("github", Tr.s(R.string.s_e40df9a), "https://github.com/nikan48g/Bisnor")
+        SocialLink("github", Tr.s(R.string.s_e40df9a), "https://github.com/bisnorgit/Bisnor")
     )
 
     @Volatile private var cached: List<SocialLink>? = null

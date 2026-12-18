@@ -283,7 +283,7 @@ class ProfileFragment : Fragment() {
                     startActivity(
                         Intent(
                             Intent.ACTION_VIEW,
-                            Uri.parse("https://github.com/nikan48g/Bisnor")
+                            Uri.parse("https://github.com/bisnorgit/Bisnor")
                         )
                     )
                 }

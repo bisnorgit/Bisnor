@@ -9,17 +9,23 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: 'Version string (e.g. 5.1.1)'
+        description: 'Version string (e.g. 6.0.0)'
         required: false
-        default: '5.1.3'
+        default: '6.0.0'
 
 permissions:
-  contents: write
+  contents: read
+
+concurrency:
+  group: desktop-release-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   build-windows:
     name: Build & Package Windows Desktop (x64)
     runs-on: windows-latest
+    permissions:
+      contents: write
 
     steps:
       - name: Checkout Code
@@ -36,7 +42,7 @@ jobs:
             $rawVer = "${{ github.ref_name }}" -replace '^v',''
           }
           if (-not $rawVer) {
-            $rawVer = "5.1.3"
+            $rawVer = "6.0.0"
           }
           # Extract clean SemVer (e.g., 5.1.1-beta -> 5.1.1)
           $cleanVer = ($rawVer -split '-')[0]

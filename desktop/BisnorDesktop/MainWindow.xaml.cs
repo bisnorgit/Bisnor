@@ -422,13 +422,13 @@ public partial class MainWindow : Window
         {
             var currentVersionStr = typeof(MainWindow).Assembly.GetName().Version?.ToString(3) ?? "5.1.1";
             string latestTag = "";
-            string releaseUrl = "https://github.com/nikan48g/Bisnor/releases";
+            string releaseUrl = "https://github.com/bisnorgit/Bisnor/releases";
             string releaseNotes = "";
             bool hasNewVersion = false;
 
             try
             {
-                using var req = new HttpRequestMessage(HttpMethod.Get, "https://api.github.com/repos/nikan48g/Bisnor/releases/latest");
+                using var req = new HttpRequestMessage(HttpMethod.Get, "https://api.github.com/repos/bisnorgit/Bisnor/releases/latest");
                 req.Headers.UserAgent.ParseAdd("BisnorDesktop-UpdateChecker");
                 var resp = await _httpClient.SendAsync(req);
                 if (resp.IsSuccessStatusCode)

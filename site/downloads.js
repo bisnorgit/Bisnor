@@ -1,5 +1,5 @@
 async function updateDownloads() {
-  const response = await fetch("https://api.github.com/repos/nikan48g/Bisnor/releases/latest");
+  const response = await fetch("https://api.github.com/repos/bisnorgit/Bisnor/releases/latest");
   if (!response.ok) return;
 
   const { assets, tag_name: tag } = await response.json();
@@ -11,7 +11,7 @@ async function updateDownloads() {
     windows: /win.*\.exe$/i,
     linux: /linux.*\.tar\.gz$/i,
   };
-  const prefix = `https://github.com/nikan48g/Bisnor/releases/download/${tag}/`;
+  const prefix = `https://github.com/bisnorgit/Bisnor/releases/download/${tag}/`;
   const downloads = Object.entries(files).map(([platform, pattern]) => {
     const asset = assets.find(({ name, browser_download_url: url }) =>
       pattern.test(name) && url?.startsWith(prefix));

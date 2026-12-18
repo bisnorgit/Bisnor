@@ -4,10 +4,10 @@ PackageIdentifier: HNN.Bisnor
 PackageVersion: 5.2.0
 PackageLocale: en-US
 Publisher: HNN
-PublisherUrl: https://github.com/nikan48g/Bisnor
-PublisherSupportUrl: https://github.com/nikan48g/Bisnor/issues
+PublisherUrl: https://github.com/bisnorgit/Bisnor
+PublisherSupportUrl: https://github.com/bisnorgit/Bisnor/issues
 PackageName: Bisnor
-PackageUrl: https://github.com/nikan48g/Bisnor
+PackageUrl: https://github.com/bisnorgit/Bisnor
 License: MIT
 Copyright: Copyright (c) 2026 HNN
 ShortDescription: Open-source movie and TV streaming client for Windows (Experimental)
@@ -25,6 +25,6 @@ Tags:
 - entertainment
 - media
 - persian
-ReleaseNotesUrl: https://github.com/nikan48g/Bisnor/releases/tag/v5.2.0
+ReleaseNotesUrl: https://github.com/bisnorgit/Bisnor/releases/tag/v5.2.0
 ManifestType: defaultLocale
 ManifestVersion: 1.9.0

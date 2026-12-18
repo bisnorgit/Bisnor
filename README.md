@@ -8,7 +8,7 @@
 
 برنامهٔ رایگان و متن‌باز برای پیدا کردن و تماشای فیلم و سریال، با رابط فارسی.
 
-[وب‌سایت بیسنور](https://nikan48g.github.io/Bisnor/) · [آخرین ریلیس](https://github.com/nikan48g/Bisnor/releases/latest) · [گزارش مشکل](https://github.com/nikan48g/Bisnor/issues)
+[وب‌سایت بیسنور](https://bisnorgit.github.io/Bisnor/) · [آخرین ریلیس](https://github.com/bisnorgit/Bisnor/releases/latest) · [گزارش مشکل](https://github.com/bisnorgit/Bisnor/issues)
 
 </div>
 
@@ -18,15 +18,15 @@
 
 | پلتفرم | وضعیت و دریافت |
 | --- | --- |
-| اندروید ۷ به بالا | [دانلود APK عمومی](https://github.com/nikan48g/Bisnor/releases/download/v6.0.0/Bisnor-Android-6.0.0-universal.apk) |
-| ویندوز ۶۴ بیتی | [دانلود نصب‌کننده](https://github.com/nikan48g/Bisnor/releases/download/v6.0.0/Bisnor-6.0.0-win-x64.exe) |
-| لینوکس | [دانلود بستهٔ دسکتاپ](https://github.com/nikan48g/Bisnor/releases/download/v6.0.0/Bisnor-Linux-6.0.0.tar.gz) |
+| اندروید ۷ به بالا | [دانلود APK عمومی](https://github.com/bisnorgit/Bisnor/releases/download/v6.0.0/Bisnor-Android-6.0.0-universal.apk) |
+| ویندوز ۶۴ بیتی | [دانلود نصب‌کننده](https://github.com/bisnorgit/Bisnor/releases/download/v6.0.0/Bisnor-6.0.0-win-x64.exe) |
+| لینوکس | [دانلود بستهٔ دسکتاپ](https://github.com/bisnorgit/Bisnor/releases/download/v6.0.0/Bisnor-Linux-6.0.0.tar.gz) |
 | وب، از جمله آیفون | [باز کردن نسخهٔ آزمایشی در مرورگر](https://bisnor-pwa.drive-storage-hnn.workers.dev/) |
 | تلویزیون سامسونگ، Tizen | [کد نسخهٔ آزمایشی](tizen-tv/) |
 
 <a href="https://rookieenough.github.io/Orion-Data/app/?id=bisnor"><img src="site/assets/orion-badge.png" alt="دریافت بیسنور از Orion Store" width="160"></a>
 
-فایل‌های مخصوص معماری‌های دیگر اندروید و چک‌سام‌ها در [ریلیس ۶٫۰٫۰](https://github.com/nikan48g/Bisnor/releases/tag/v6.0.0) هستند. وضعیت سازگاری اندروید تی‌وی در [ایشوی ۱۶](https://github.com/nikan48g/Bisnor/issues/16) پیگیری می‌شود.
+فایل‌های مخصوص معماری‌های دیگر اندروید و چک‌سام‌ها در [ریلیس ۶٫۰٫۰](https://github.com/bisnorgit/Bisnor/releases/tag/v6.0.0) هستند. وضعیت سازگاری اندروید تی‌وی در [ایشوی ۱۶](https://github.com/bisnorgit/Bisnor/issues/16) پیگیری می‌شود.
 
 ## 🎬 با بیسنور چی کار می‌شه کرد؟
 
@@ -41,7 +41,7 @@
 
 ## 🤝 ساخت و مشارکت
 
-از [راهنمای ساخت](docs/BUILD.md) شروع کن. اگه باگی پیدا کردی، [یه ایشو باز کن](https://github.com/nikan48g/Bisnor/issues) و نسخهٔ بیسنور، دستگاه و مراحل دیدن مشکل رو بنویس. اگه ایده یا PR داری، خوشحال می‌شیم ببینیمش!
+از [راهنمای ساخت](docs/BUILD.md) شروع کن. اگه باگی پیدا کردی، [یه ایشو باز کن](https://github.com/bisnorgit/Bisnor/issues) و نسخهٔ بیسنور، دستگاه و مراحل دیدن مشکل رو بنویس. اگه ایده یا PR داری، خوشحال می‌شیم ببینیمش!
 
 ## 💎 منابع محتوا و مجوز
 

@@ -11,7 +11,7 @@
 
 #define MyAppName "Bisnor"
 #define MyAppPublisher "HNN"
-#define MyAppURL "https://github.com/nikan48g/Bisnor"
+#define MyAppURL "https://github.com/bisnorgit/Bisnor"
 #define MyAppExeName "Bisnor.exe"
 #define MyAppId "{{E1D4A738-4F92-4C61-9E2F-068DF14D9842}"
 

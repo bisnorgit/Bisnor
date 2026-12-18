@@ -20,7 +20,7 @@ AppsAndFeaturesEntries:
 ReleaseDate: 2026-10-21
 Installers:
 - Architecture: x64
-  InstallerUrl: https://github.com/nikan48g/Bisnor/releases/download/v5.2.0/Bisnor-5.2.0-win-x64.exe
+  InstallerUrl: https://github.com/bisnorgit/Bisnor/releases/download/v5.2.0/Bisnor-5.2.0-win-x64.exe
   InstallerSha256: 6D9B0DB02E0D64F11AC3FA4C06A3D5189DC66F5E3455BCCDC5D7D8035AFEB80A
 ManifestType: installer
 ManifestVersion: 1.9.0

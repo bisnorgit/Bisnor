@@ -759,7 +759,7 @@ class BisnorApp {
         });
 
         document.getElementById("btn-open-github")?.addEventListener("click", () => {
-            this.postNative("openUrl", { url: "https://github.com/nikan48g/Bisnor" });
+            this.postNative("openUrl", { url: "https://github.com/bisnorgit/Bisnor" });
         });
 
         // Auth Form
@@ -1946,7 +1946,7 @@ class BisnorApp {
         // Official channels are always listed, even if social.md (or the network) omits them.
         const defaults = [
             { platform: "telegram", label: "کانال تلگرام بیسنور", url: "https://t.me/bisnor" },
-            { platform: "github", label: "گیت‌هاب بیسنور", url: "https://github.com/nikan48g/Bisnor" }
+            { platform: "github", label: "گیت‌هاب بیسنور", url: "https://github.com/bisnorgit/Bisnor" }
         ];
         let fetched = [];
         try {

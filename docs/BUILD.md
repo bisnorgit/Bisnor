@@ -7,7 +7,7 @@
 نیازمندی‌ها: Android Studio، JDK 17، Android SDK 35 و Git.
 
 ```bash
-git clone https://github.com/nikan48g/Bisnor.git
+git clone https://github.com/bisnorgit/Bisnor.git
 cd Bisnor
 ```
 
@@ -78,26 +78,26 @@ dotnet publish desktop/BisnorDesktop/BisnorDesktop.csproj `
 ساخت Installer:
 
 ```powershell
-& "C:\Users\<User>\AppData\Local\Programs\Inno Setup 6\ISCC.exe" /DMyAppVersion="5.1.3" packaging/innosetup/Bisnor.iss
+& "C:\Users\<User>\AppData\Local\Programs\Inno Setup 6\ISCC.exe" /DMyAppVersion="6.0.0" packaging/innosetup/Bisnor.iss
 ```
 
 WinGet manifest:
 
 ```text
-packaging/winget/manifests/h/HNN/Bisnor/5.1.1/
+packaging/winget/manifests/h/HNN/Bisnor/5.2.0/
 ```
 
 اعتبارسنجی:
 
 ```powershell
-winget validate --manifest packaging/winget/manifests/h/HNN/Bisnor/5.1.1
+winget validate --manifest packaging/winget/manifests/h/HNN/Bisnor/5.2.0
 ```
 
 تست Local Manifest:
 
 ```powershell
 winget settings --enable LocalManifestFiles
-winget install --manifest packaging/winget/manifests/h/HNN/Bisnor/5.1.1
+winget install --manifest packaging/winget/manifests/h/HNN/Bisnor/5.2.0
 ```
 
 ## 🧪 تست
