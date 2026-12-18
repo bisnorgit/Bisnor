@@ -24,8 +24,8 @@ reports within 72 hours and to publish a fix or mitigation as soon as possible.
 ## Scope
 
 - The Bisnor Android, Windows, Web/PWA and Tizen clients in this repository.
-- The Cloudflare Worker and Supabase Edge Functions in `cloudflare/` and
-  `supabase/`.
+- The Cloudflare Worker and Supabase Edge Functions in `services/cloudflare/` and
+  `services/supabase/`.
 
 Third-party services (IranFlix, NextMovie, Supabase, Cloudflare) are out of
 scope; report issues in those services to their respective owners.
@@ -33,5 +33,5 @@ scope; report issues in those services to their respective owners.
 ## Secrets
 
 Never commit service-role keys, keystores, signing certificates, API keys or
-tokens. Use `keystore.properties.example` and `local.properties.example` as
+tokens. Use `platforms/android/keystore.properties.example` and `platforms/android/local.properties.example` as
 templates and keep real values in local files or repository secrets.

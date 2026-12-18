@@ -6,7 +6,7 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <UseWPF>true</UseWPF>
-    <ApplicationIcon>wwwroot\assets\logo.ico</ApplicationIcon>
+    <ApplicationIcon>..\..\web\app\assets\logo.ico</ApplicationIcon>
     <AssemblyName>Bisnor</AssemblyName>
     <RootNamespace>BisnorDesktop</RootNamespace>
     <Product>Bisnor</Product>
@@ -28,7 +28,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <None Include="wwwroot\**">
+    <None Include="..\..\web\app\**\*" Link="wwwroot\%(RecursiveDir)%(Filename)%(Extension)">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
   </ItemGroup>

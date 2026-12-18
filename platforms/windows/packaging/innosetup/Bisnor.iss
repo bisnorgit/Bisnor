@@ -6,7 +6,7 @@
 ; =====================================================================
 
 #ifndef MyAppVersion
-#define MyAppVersion "5.1.3"
+#define MyAppVersion "6.0.0"
 #endif
 
 #define MyAppName "Bisnor"
@@ -40,7 +40,7 @@ ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
 
 ; Visuals & Branding
-SetupIconFile=..\..\desktop\BisnorDesktop\wwwroot\assets\logo.ico
+SetupIconFile=..\..\..\web\app\assets\logo.ico
 UninstallDisplayIcon={app}\{#MyAppExeName}
 UninstallDisplayName={#MyAppName}
 ShowLanguageDialog=no
@@ -65,7 +65,7 @@ Name: "english"; MessagesFile: "compiler:Default.isl"
 Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{cm:AdditionalIcons}"; Flags: unchecked
 
 [Files]
-Source: "..\..\desktop\publish\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "..\..\publish\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
 
 [Icons]
 Name: "{autoprograms}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; IconFilename: "{app}\{#MyAppExeName}"

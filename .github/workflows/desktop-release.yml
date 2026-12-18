@@ -59,8 +59,8 @@ jobs:
       - name: Verify API-only web catalog
         shell: pwsh
         run: |
-          $desktop = "desktop/BisnorDesktop/wwwroot/js/data.js"
-          $forbiddenFiles = @("desktop/BisnorDesktop/wwwroot/js/real_catalog_seed.json")
+          $desktop = "platforms/web/app/js/data.js"
+          $forbiddenFiles = @("platforms/web/app/js/real_catalog_seed.json")
           if ($forbiddenFiles | Where-Object { Test-Path $_ }) {
             throw "Bundled catalog seed files are forbidden."
           }
@@ -71,16 +71,16 @@ jobs:
 
       - name: Test Android-parity catalog pagination
         shell: pwsh
-        run: node desktop/tests/catalog-pagination.test.js
+        run: node platforms/windows/tests/catalog-pagination.test.js
 
       - name: Test two-source matching and merging
         shell: pwsh
-        run: node desktop/tests/two-source-merge.test.js
+        run: node platforms/windows/tests/two-source-merge.test.js
 
       - name: Publish Bisnor Desktop
         shell: pwsh
         run: |
-          dotnet publish desktop/BisnorDesktop/BisnorDesktop.csproj `
+          dotnet publish platforms/windows/BisnorDesktop/BisnorDesktop.csproj `
             -c Release `
             -r win-x64 `
             --self-contained false `
@@ -88,7 +88,7 @@ jobs:
             -p:Version="${{ steps.get_version.outputs.VERSION }}.0" `
             -p:AssemblyVersion="${{ steps.get_version.outputs.VERSION }}.0" `
             -p:FileVersion="${{ steps.get_version.outputs.VERSION }}.0" `
-            -o desktop/publish
+            -o platforms/windows/publish
 
       - name: Install Inno Setup
         shell: pwsh
@@ -102,7 +102,7 @@ jobs:
           if (-not (Test-Path $isccPath)) {
             $isccPath = "ISCC.exe"
           }
-          & $isccPath /DMyAppVersion="${{ steps.get_version.outputs.VERSION }}" packaging/innosetup/Bisnor.iss
+          & $isccPath /DMyAppVersion="${{ steps.get_version.outputs.VERSION }}" platforms/windows/packaging/innosetup/Bisnor.iss
 
       - name: Code Signing (Pluggable via Secrets)
         shell: pwsh
@@ -117,7 +117,7 @@ jobs:
             $certPath = [IO.Path]::Combine($env:RUNNER_TEMP, "sign_cert.pfx")
             [IO.File]::WriteAllBytes($certPath, $certBytes)
             
-            $installerPath = "packaging\innosetup\Output\Bisnor-$env:APP_VERSION-win-x64.exe"
+            $installerPath = "platforms\windows\packaging\innosetup\Output\Bisnor-$env:APP_VERSION-win-x64.exe"
             & "C:\Program Files (x86)\Windows Kits\10\bin\x64\signtool.exe" sign `
               /f $certPath `
               /p $env:CERT_PASSWORD `
@@ -136,9 +136,9 @@ jobs:
         id: checksums
         shell: pwsh
         run: |
-          $installer = Get-Item "packaging\innosetup\Output\Bisnor-*-win-x64.exe"
+          $installer = Get-Item "platforms\windows\packaging\innosetup\Output\Bisnor-*-win-x64.exe"
           $hash = (Get-FileHash -Path $installer.FullName -Algorithm SHA256).Hash
-          "$hash  $($installer.Name)" | Out-File -FilePath "packaging\innosetup\Output\SHA256SUMS.txt" -Encoding ascii
+          "$hash  $($installer.Name)" | Out-File -FilePath "platforms\windows\packaging\innosetup\Output\SHA256SUMS.txt" -Encoding ascii
           Write-Host "============================================="
           Write-Host "Generated Installer: $($installer.Name)"
           Write-Host "SHA256: $hash"
@@ -151,8 +151,8 @@ jobs:
         with:
           name: bisnor-windows-x64-installer
           path: |
-            packaging/innosetup/Output/*.exe
-            packaging/innosetup/Output/SHA256SUMS.txt
+            platforms/windows/packaging/innosetup/Output/*.exe
+            platforms/windows/packaging/innosetup/Output/SHA256SUMS.txt
           if-no-files-found: error
 
       - name: Attach Assets to GitHub Release
@@ -161,7 +161,7 @@ jobs:
         with:
           prerelease: ${{ contains(github.ref_name, '-') }}
           files: |
-            packaging/innosetup/Output/*.exe
-            packaging/innosetup/Output/SHA256SUMS.txt
+            platforms/windows/packaging/innosetup/Output/*.exe
+            platforms/windows/packaging/innosetup/Output/SHA256SUMS.txt
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

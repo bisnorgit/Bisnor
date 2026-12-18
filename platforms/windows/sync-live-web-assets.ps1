@@ -1,13 +1,13 @@
-param(
-    [string]$RepositoryRoot = (Split-Path -Parent $PSScriptRoot)
+﻿param(
+    [string]$RepositoryRoot = (Resolve-Path (Join-Path $PSScriptRoot "..\..")).Path
 )
 
 $ErrorActionPreference = "Stop"
 
-$client = Join-Path $RepositoryRoot "desktop\BisnorDesktop\wwwroot\js\data.js"
+$client = Join-Path $RepositoryRoot "platforms\web\app\js\data.js"
 if (-not (Test-Path -LiteralPath $client)) { throw "Live catalog client not found: $client" }
 
-$forbidden = @((Join-Path $RepositoryRoot "desktop\BisnorDesktop\wwwroot\js\real_catalog_seed.json"))
+$forbidden = @((Join-Path $RepositoryRoot "platforms\web\app\js\real_catalog_seed.json"))
 
 foreach ($path in $forbidden) {
     if (Test-Path -LiteralPath $path) {

@@ -3,8 +3,8 @@ const fs = require("node:fs");
 const path = require("node:path");
 const vm = require("node:vm");
 
-const repositoryRoot = path.resolve(__dirname, "..", "..");
-const wwwroot = path.join(repositoryRoot, "desktop", "BisnorDesktop", "wwwroot", "js");
+const repositoryRoot = path.resolve(__dirname, "..", "..", "..");
+const wwwroot = path.join(repositoryRoot, "platforms", "web", "app", "js");
 
 const stored = new Map();
 const context = {

@@ -16,7 +16,4 @@ Then deploy only after choosing the production hostname:
 npm run deploy
 ```
 
-After Cloudflare returns the final Worker/custom-domain URL, put it in
-`site/config.js` as `window.BISNOR_WEB_APP_URL`. The GitHub Pages hub keeps the
-Web button disabled until this value is deliberately configured, so previews
-never point users at a made-up production address.
+The shared web client lives in `platforms/web/app/`; the worker serves it as static assets and proxies only allowlisted API endpoints. The GitHub Pages hub in `platforms/web/site/` reads the latest release from the GitHub API.

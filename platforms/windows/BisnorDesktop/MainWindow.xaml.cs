@@ -105,8 +105,7 @@ public partial class MainWindow : Window
             var searchPaths = new[]
             {
                 Path.Combine(baseDir, "wwwroot", "index.html"),
-                Path.GetFullPath(Path.Combine(baseDir, "..", "..", "..", "wwwroot", "index.html")),
-                Path.GetFullPath(Path.Combine(baseDir, "..", "BisnorDesktop", "wwwroot", "index.html")),
+                Path.GetFullPath(Path.Combine(baseDir, "..", "..", "..", "..", "..", "..", "web", "app", "index.html")),
                 Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "wwwroot", "index.html"))
             };
 

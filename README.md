@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.webp" alt="صفحه‌های خانه، جست‌وجو و جزئیات فیلم در بیسنور" width="100%">
+<img src="branding/banner.webp" alt="صفحه‌های خانه، جست‌وجو و جزئیات فیلم در بیسنور" width="100%">
 
 # بیسنور · Bisnor
 
@@ -22,9 +22,9 @@
 | ویندوز ۶۴ بیتی | [دانلود نصب‌کننده](https://github.com/bisnorgit/Bisnor/releases/download/v6.0.0/Bisnor-6.0.0-win-x64.exe) |
 | لینوکس | [دانلود بستهٔ دسکتاپ](https://github.com/bisnorgit/Bisnor/releases/download/v6.0.0/Bisnor-Linux-6.0.0.tar.gz) |
 | وب، از جمله آیفون | [باز کردن نسخهٔ آزمایشی در مرورگر](https://bisnor-pwa.drive-storage-hnn.workers.dev/) |
-| تلویزیون سامسونگ، Tizen | [کد نسخهٔ آزمایشی](tizen-tv/) |
+| تلویزیون سامسونگ، Tizen | [کد نسخهٔ آزمایشی](platforms/tizen/) |
 
-<a href="https://rookieenough.github.io/Orion-Data/app/?id=bisnor"><img src="site/assets/orion-badge.png" alt="دریافت بیسنور از Orion Store" width="160"></a>
+<a href="https://rookieenough.github.io/Orion-Data/app/?id=bisnor"><img src="platforms/web/site/assets/orion-badge.png" alt="دریافت بیسنور از Orion Store" width="160"></a>
 
 فایل‌های مخصوص معماری‌های دیگر اندروید و چک‌سام‌ها در [ریلیس ۶٫۰٫۰](https://github.com/bisnorgit/Bisnor/releases/tag/v6.0.0) هستند. وضعیت سازگاری اندروید تی‌وی در [ایشوی ۱۶](https://github.com/bisnorgit/Bisnor/issues/16) پیگیری می‌شود.
 
@@ -38,6 +38,27 @@
 ## 🔐 امنیت حساب
 
 فعال‌سازی Authenticator از ثبت‌نام یا تنظیمات حساب در دسترس است. پس از فعال‌سازی، کد شش‌رقمی برای ورود لازم است. کدهای یک‌بارمصرف بازیابی را هنگام راه‌اندازی در جای امن نگه دار.
+
+## 🗂️ ساختار ریپو
+
+هر پلتفرم و سرویس، پوشهٔ مخصوص خودش را دارد:
+
+```text
+.
+├── platforms/
+│   ├── android/      # اپ اندروید (Kotlin + Gradle)
+│   ├── windows/      # اپ دسکتاپ ویندوز (WPF + WebView2) و بسته‌بندی Inno Setup / WinGet
+│   ├── web/
+│   │   ├── app/      # رابط وب/PWA (مشترک با ویندوز)
+│   │   └── site/     # وب‌سایت معرفی و دانلود (GitHub Pages)
+│   └── tizen/        # اپ تلویزیون سامسونگ (Tizen)
+├── services/
+│   ├── cloudflare/   # Cloudflare Worker (میزبانی PWA و پروکسی API)
+│   └── supabase/     # Edge Functions و مایگریشن‌های دیتابیس
+├── branding/         # لوگو، بنر و تصاویر برند
+├── docs/             # مستندات، راهنمای ساخت و اسکرین‌شات‌ها
+└── .github/          # ورک‌فلوهای CI/CD و قالب‌های ایشو
+```
 
 ## 🤝 ساخت و مشارکت
 

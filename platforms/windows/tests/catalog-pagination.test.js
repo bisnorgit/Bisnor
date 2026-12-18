@@ -3,17 +3,17 @@ const fs = require("node:fs");
 const path = require("node:path");
 const vm = require("node:vm");
 
-const repositoryRoot = path.resolve(__dirname, "..", "..");
+const repositoryRoot = path.resolve(__dirname, "..", "..", "..");
 const providerLayer = fs.readFileSync(
-    path.join(repositoryRoot, "desktop", "BisnorDesktop", "wwwroot", "js", "providers.js"),
+    path.join(repositoryRoot, "platforms", "web", "app", "js", "providers.js"),
     "utf8"
 );
 const catalogClient = fs.readFileSync(
-    path.join(repositoryRoot, "desktop", "BisnorDesktop", "wwwroot", "js", "data.js"),
+    path.join(repositoryRoot, "platforms", "web", "app", "js", "data.js"),
     "utf8"
 );
 const desktopController = fs.readFileSync(
-    path.join(repositoryRoot, "desktop", "BisnorDesktop", "wwwroot", "js", "app.js"),
+    path.join(repositoryRoot, "platforms", "web", "app", "js", "app.js"),
     "utf8"
 );
 

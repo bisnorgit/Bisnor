@@ -3,8 +3,14 @@ name: Bisnor Android CI
 on:
   push:
     branches: [ main ]
+    paths:
+      - "platforms/android/**"
+      - ".github/workflows/android-ci.yml"
   pull_request:
     branches: [ main ]
+    paths:
+      - "platforms/android/**"
+      - ".github/workflows/android-ci.yml"
 
 permissions:
   contents: read
@@ -17,6 +23,9 @@ jobs:
   build-and-test:
     name: Build & Run Unit Tests
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: platforms/android
 
     steps:
       - name: Checkout Code
@@ -30,6 +39,8 @@ jobs:
 
       - name: Setup Gradle Cache
         uses: gradle/actions/setup-gradle@v4
+        with:
+          build-root-directory: platforms/android
 
       - name: Grant Execute Permission for Gradlew
         run: chmod +x gradlew
@@ -45,7 +56,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: unit-test-results
-          path: app/build/reports/tests/testDebugUnitTest/
+          path: platforms/android/app/build/reports/tests/testDebugUnitTest/
           retention-days: 7
 
       - name: Upload Debug APK
@@ -53,5 +64,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: Bisnor-Debug-APK
-          path: app/build/outputs/apk/debug/app-debug.apk
+          path: platforms/android/app/build/outputs/apk/debug/app-debug.apk
           retention-days: 14

@@ -1,48 +1,55 @@
 *.iml
 .gradle
+.gradle/
+.kotlin/
 /local.properties
+local.properties
 /.idea/
+.idea/
 .DS_Store
-/build
+**/build/
 /captures
 .externalNativeBuild
 .cxx
-local.properties
 *.db
 *.sqlite*
-desktop/build_output/
-desktop/**/bin/
-desktop/**/obj/
-desktop/publish/
-desktop/publish-*/
-desktop/real_*.json
-.kotlin/
-*.apk
-*.wgt
-*.exe
-tizen-tv/Debug/
-.tizen-rds/
+
+# Android signing / packaging
 keystore.properties
 *.jks
 *.keystore
+*.apk
 
-# Windows Packaging & Certificates
-packaging/innosetup/Output/
+# Windows desktop build output
+platforms/windows/build_output/
+platforms/windows/**/bin/
+platforms/windows/**/obj/
+platforms/windows/publish/
+platforms/windows/publish-*/
+platforms/windows/real_*.json
+platforms/windows/packaging/innosetup/Output/
+*.exe
 *.pfx
 *.p12
 *.cer
 *.snk
 *.key
-*.log
+
+# Tizen
+platforms/tizen/Debug/
+.tizen-rds/
+*.wgt
+
+# Cloudflare / Node
 node_modules/
 .wrangler/
 
-# Local tooling, build artifacts and archives (never commit)
-.claude/
-.idea/
+# Logs & local tooling / archives (never commit)
+*.log
 *.bundle
 *.zip
 *.tar.gz
+.claude/
 dist_out/
 publish-5.*/
 _work/
@@ -54,4 +61,3 @@ tools_i18n/
 pr12*.json
 rel_list.json
 Bisnor-*
-
